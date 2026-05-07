@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color:rgb(8, 81, 177);
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    margin: 0px;
+}
+
+span {
+    background-color: red;
+}
+
+.resaltado {
+    background-color: whitesmoke;
+}
+
+p {
+    font-size: 24px;
+}
+
+.disco{
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px 0px 50px 0px;
+    padding: 10px;
+    box-shadow: 8px 10px 45px -2px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 8px 10px 45px -2px rgba(0,0,0,0.75);
+    -moz-box-shadow: 8px 10px 45px -2px rgba(0,0,0,0.75);
+}
+
+.disco img {
+    width: 280px;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    padding: 10px 50px 0px 50px;
+}
+
+.contenedorDiscos {
+    display: flex;
+    justify-content: space-around;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: space-around;
+}
+
+.liks{
+    background-color: whitesmoke;
+    color: red;
+    padding: 9px;
+    margin: 0px 0px 10px 0px;
+    border-radius: 8px; 
+    text-decoration: none;
+}
+
+@media(max-width: 768px){
+    .contenedorDiscos{
+        flex-wrap: wrap;
+    }
+}
+
+footer {
+    margin: 0px;
+    background-color:rgb(0, 1, 49);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.redes{
+    display:flex;
+    justify-content: space-between;
+    width: 250px;
+    padding: 20px 0px;
+}
+
+header {
+    background-color:rgb(8, 81, 177);
+    position: sticky;
+    top: 0;
+    padding: 0px 0px 10px 0px;
+}
+
+.logo {
+    width: 290px;
+    display: block;
+    margin: 0 auto;
+}
